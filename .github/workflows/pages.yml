@@ -3,7 +3,8 @@ on:
   push:
     branches: ["main"]
     paths:
-      - "index.html"\n      - "glowup/**"
+      - "index.html"
+      - "glowup/**"
       - ".github/workflows/pages.yml"
   workflow_dispatch:
 permissions:
